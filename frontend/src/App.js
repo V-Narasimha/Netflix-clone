@@ -12,7 +12,7 @@ function App() {
       setpassword(evt.target.value)
  }
   function check(){
-  var logindetails=axios.get(`http://localhost:5000/login?username=${user}&pass=${password}`)
+  var logindetails=axios.get(`https://netflix-backend-8wji.onrender.com/login?username=${user}&pass=${password}`)
     logindetails.then(function(data){
       if(data.data===true)
       {
